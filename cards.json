@@ -1,1 +1,134 @@
-{"invalid": "structure"}
+[
+  {
+    "question": "Qu'est-ce que le principe SOLID 'O' ?",
+    "answer": "Open/Closed Principle",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "En Python, comment appelle-t-on une fonction à l'intérieur d'une classe ?",
+    "answer": "Une Méthode",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Qu'est-ce qu'une métadonnée ?",
+    "answer": "Une donnée servant à définir ou décrire une autre donnée",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Qui est considéré comme le père de la théorie de l'information ?",
+    "answer": "Claude Shannon",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quelle structure de données Python est mutable et ordonnée ?",
+    "answer": "La Liste (List)",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quels sont les '3 V' qui caractérisent l'ère du Big Data ?",
+    "answer": "1. Volume (Croissance exponentielle des données).\n2. Vélocité (Vitesse de génération et besoin de traitement rapide).\n3. Variété (Diversité des formats : structurés, semi-structurés, non structurés).",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quelle est la proposition de valeur d'Hadoop concernant l'évolutivité (Scalability) ?",
+    "answer": "Hadoop permet d'ajouter des nœuds horizontalement (serveurs standards peu coûteux) pour augmenter la capacité de stockage et de traitement.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Comment Hadoop assure-t-il la tolérance aux pannes (Fault Tolerance) ?",
+    "answer": "Les données sont répliquées sur plusieurs nœuds. Si un nœud tombe en panne, le système continue de fonctionner sans perte de données.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quels sont les trois composants fondamentaux du framework Hadoop ?",
+    "answer": "1. HDFS (Stockage distribué).\n2. YARN (Gestion des ressources).\n3. MapReduce (Modèle de traitement par lots).",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quel composant de l'écosystème Hadoop permet d'interroger les données avec un langage proche du SQL (HiveQL) ?",
+    "answer": "Hive.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quel est le rôle de ZooKeeper dans l'écosystème Hadoop ?",
+    "answer": "C'est un service de coordination pour la gestion des configurations et l'état des services distribués.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Dans le contexte du Big Data distribué, pourquoi la sérialisation est-elle critique ?",
+    "answer": "Les objets Java doivent être convertis en flux d'octets pour être envoyés sur le réseau entre les nœuds. C'est coûteux en CPU et bande passante.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quelle est la différence entre le stockage SAN/NAS et HDFS concernant l'accès aux données ?",
+    "answer": "SAN/NAS sépare le calcul et le stockage (goulot d'étranglement réseau), tandis que HDFS stocke les données localement sur les nœuds de calcul (Le Calcul va aux Données).",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Qu'est-ce que le principe de Localité des Données (Data Locality) ?",
+    "answer": "YARN essaie d'exécuter la tâche de traitement sur le nœud qui détient déjà les données nécessaires pour éviter le transfert réseau.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quel est le rôle de la phase 'Map' dans MapReduce ?",
+    "answer": "Elle transforme les paires (clé, valeur) en entrée en une liste de paires intermédiaires. C'est une étape hautement parallélisable.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quel est le rôle de la phase 'Shuffle & Sort' (Brassage et Tri) ?",
+    "answer": "Le framework regroupe automatiquement toutes les valeurs ayant la même clé intermédiaire et les trie avant de les envoyer au Reducer.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quel est le rôle de la phase 'Reduce' dans MapReduce ?",
+    "answer": "Elle prend une clé intermédiaire et la liste de ses valeurs associées pour produire le résultat final (agrégation).",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Quelle interface Java Hadoop utilise-t-il pour une sérialisation optimisée (au lieu de java.io.Serializable) ?",
+    "answer": "L'interface Writable.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Qu'est-ce qu'une tâche 'embarrassingly parallel' (parallélisme embarrassant) ?",
+    "answer": "Une tâche où chaque unité de travail est indépendante des autres (ex: comptage de mots), ce qui la rend compatible avec MapReduce.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Pourquoi le calcul d'une moyenne (Mean) nécessite-t-il une astuce en MapReduce ?",
+    "answer": "La moyenne n'est pas associative. Il faut émettre une paire (Somme, Compte) dans le Map pour pouvoir agréger correctement dans le Reduce.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Dans HDFS, quel est le rôle du NameNode ?",
+    "answer": "C'est le Maître (Master). Il gère les métadonnées (où se trouvent les blocs) et l'espace de noms du système de fichiers.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  },
+  {
+    "question": "Dans HDFS, quel est le rôle des DataNodes ?",
+    "answer": "Ce sont les Esclaves. Ils stockent les blocs de données réels et servent les requêtes de lecture/écriture.",
+    "box": 1,
+    "next_review": "2025-12-08"
+  }
+]
